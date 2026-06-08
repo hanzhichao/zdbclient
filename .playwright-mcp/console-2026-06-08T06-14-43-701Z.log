@@ -1,0 +1,53 @@
+[    1790ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:16383
+[    2425ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/c8b9a_next_dist_client_08a34cf2._.js:14983
+[    2494ms] [LOG] [Fast Refresh] done in 170ms @ http://localhost:3000/_next/static/chunks/c8b9a_next_dist_client_08a34cf2._.js:14847
+[   32929ms] [WARNING] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}. @ http://localhost:3000/_next/static/chunks/node_modules__pnpm_2d91e435._.js:11179
+[   32932ms] [WARNING] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}. @ http://localhost:3000/_next/static/chunks/node_modules__pnpm_2d91e435._.js:11179
+[   33113ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) %o @ http://localhost:3000/:0
+[  113527ms] [ERROR] Connect failed: TypeError: Cannot read properties of undefined (reading 'invoke')
+    at invoke (http://localhost:3000/_next/static/chunks/node_modules__pnpm_2d91e435._.js:13029:39)
+    at dbConnect (http://localhost:3000/_next/static/chunks/src_335d828c._.js:820:239)
+    at handleConnect (http://localhost:3000/_next/static/chunks/src_335d828c._.js:1978:167)
+    at handleToggleConnection (http://localhost:3000/_next/static/chunks/src_335d828c._.js:2034:19)
+    at onClick (http://localhost:3000/_next/static/chunks/src_335d828c._.js:2154:66)
+    at executeDispatch (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:10906:13)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:3073:74)
+    at processDispatchQueue (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:10932:41)
+    at http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:11223:13
+    at batchedUpdates$1 (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:4384:44)
+    at dispatchEventForPluginEventSystem (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:11008:9)
+    at dispatchEvent (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:13121:37)
+    at dispatchDiscreteEvent (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:13103:64) @ http://localhost:3000/_next/static/chunks/c8b9a_next_dist_client_08a34cf2._.js:1225
+[  113670ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/c8b9a_next_dist_client_08a34cf2._.js:14983
+[  113709ms] [LOG] [Fast Refresh] done in 141ms @ http://localhost:3000/_next/static/chunks/c8b9a_next_dist_client_08a34cf2._.js:14847
+[  113750ms] [ERROR] Connect failed: TypeError: Cannot read properties of undefined (reading 'invoke')
+    at invoke (http://localhost:3000/_next/static/chunks/node_modules__pnpm_2d91e435._.js:13029:39)
+    at dbConnect (http://localhost:3000/_next/static/chunks/src_335d828c._.js:820:239)
+    at handleConnect (http://localhost:3000/_next/static/chunks/src_335d828c._.js:1978:167)
+    at handleToggleConnection (http://localhost:3000/_next/static/chunks/src_335d828c._.js:2034:19)
+    at onClick (http://localhost:3000/_next/static/chunks/src_335d828c._.js:2154:66)
+    at executeDispatch (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:10906:13)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:3073:74)
+    at processDispatchQueue (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:10932:41)
+    at http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:11223:13
+    at batchedUpdates$1 (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:4384:44)
+    at dispatchEventForPluginEventSystem (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:11008:9)
+    at dispatchEvent (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:13121:37)
+    at dispatchDiscreteEvent (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:13103:64) @ http://localhost:3000/_next/static/chunks/c8b9a_next_dist_client_08a34cf2._.js:1225
+[  118106ms] [ERROR] Connect failed: TypeError: Cannot read properties of undefined (reading 'invoke')
+    at invoke (http://localhost:3000/_next/static/chunks/node_modules__pnpm_2d91e435._.js:13029:39)
+    at dbConnect (http://localhost:3000/_next/static/chunks/src_335d828c._.js:820:239)
+    at handleConnect (http://localhost:3000/_next/static/chunks/src_335d828c._.js:1978:167)
+    at handleToggleConnection (http://localhost:3000/_next/static/chunks/src_335d828c._.js:2034:19)
+    at onClick (http://localhost:3000/_next/static/chunks/src_335d828c._.js:2154:66)
+    at executeDispatch (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:10906:13)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:3073:74)
+    at processDispatchQueue (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:10932:41)
+    at http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:11223:13
+    at batchedUpdates$1 (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:4384:44)
+    at dispatchEventForPluginEventSystem (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:11008:9)
+    at dispatchEvent (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:13121:37)
+    at dispatchDiscreteEvent (http://localhost:3000/_next/static/chunks/c8b9a_next_dist_compiled_6eecdb85._.js:13103:64) @ http://localhost:3000/_next/static/chunks/c8b9a_next_dist_client_08a34cf2._.js:1225
+[  121211ms] [WARNING] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}. @ http://localhost:3000/_next/static/chunks/node_modules__pnpm_2d91e435._.js:11179
+[  121212ms] [WARNING] Warning: Missing `Description` or `aria-describedby={undefined}` for {DialogContent}. @ http://localhost:3000/_next/static/chunks/node_modules__pnpm_2d91e435._.js:11179
+[  121311ms] [VERBOSE] [DOM] Password field is not contained in a form: (More info: https://goo.gl/9p2vKq) @ http://localhost:3000/:0
